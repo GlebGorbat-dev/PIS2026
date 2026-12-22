@@ -33,6 +33,7 @@ models/*.onnx
 !models/barley.pt
 !models/maize.pt
 !models/crop_gate.pt
+!models/barley2.pt
 runs/
 logs/
 *.log
@@ -40,3 +41,8 @@ logs/
 .ipynb_checkpoints/
 
 demos/*.mov
+
+# сырые датасеты (не коммитим)
+Malting_Barley_Dataset/
+Long 2023 Plant Path 999 photos/
+Experiment_small/

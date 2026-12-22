@@ -11,7 +11,7 @@ from PIL import Image
 
 from src.model.architecture import build_model, pick_device
 from src.model.dataset import build_transforms
-from src.paths import CROP_CHECKPOINTS, STAGE4_CHECKPOINT, load_dataset_config
+from src.paths import CROP_CHECKPOINTS, STAGE4_CHECKPOINT, STAGE10_CHECKPOINT, load_dataset_config
 
 _CACHE: dict[tuple, dict] | None = {}
 
@@ -38,7 +38,7 @@ def load_checkpoint(path: Path | None = None, device: torch.device | None = None
     global _CACHE
     if _CACHE is None:
         _CACHE = {}
-    checkpoint_path = path or STAGE4_CHECKPOINT
+    checkpoint_path = path or STAGE10_CHECKPOINT
     device = device or pick_device()
     cache_key = (str(checkpoint_path), str(device))
     cached = _CACHE.get(cache_key)
@@ -57,6 +57,7 @@ def load_checkpoint(path: Path | None = None, device: torch.device | None = None
         len(class_names),
         pretrained=False,
         freeze_backbone=False,
+        architecture=str(train_config.get("architecture", "mobilenet_v3_small")),
     )
     model.load_state_dict(payload["model_state"])
     model.to(device)

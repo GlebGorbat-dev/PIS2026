@@ -1,0 +1,137 @@
+{
+  "split": "test",
+  "split_csv": "data/processed/splits/test.csv",
+  "split_csv_md5": "5c14bf350bae78f11752fbd834530930",
+  "weights": "models/wheat_effnet.pt",
+  "weights_md5": "9cc7eb9308a1aadc79fcbfb624b2fe45",
+  "architecture": "efficientnet_b0",
+  "best_val_accuracy_at_training": 0.8859,
+  "device": "cpu",
+  "classes": [
+    "healthy",
+    "yellow_rust",
+    "brown_rust",
+    "septoria",
+    "mildew"
+  ],
+  "images": 149,
+  "accuracy": 0.8121,
+  "balanced_accuracy": 0.8021,
+  "top2_accuracy": 0.953,
+  "macro": {
+    "precision": 0.8333,
+    "recall": 0.8021,
+    "f1": 0.812
+  },
+  "weighted": {
+    "precision": 0.8185,
+    "recall": 0.8121,
+    "f1": 0.8104
+  },
+  "mAP": 0.9125,
+  "roc_auc_macro_ovr": 0.9693,
+  "log_loss": 0.496,
+  "expected_calibration_error": 0.0802,
+  "mean_confidence_correct": 0.8216,
+  "mean_confidence_wrong": 0.612,
+  "count_error": {
+    "mae_per_class": 4.4,
+    "misassigned_share": 0.0738
+  },
+  "per_class": {
+    "healthy": {
+      "precision": 0.875,
+      "recall": 0.7778,
+      "f1": 0.8235,
+      "average_precision": 0.9039,
+      "support": 18,
+      "predicted_count": 16,
+      "count_error": -2
+    },
+    "yellow_rust": {
+      "precision": 0.8065,
+      "recall": 0.6944,
+      "f1": 0.7463,
+      "average_precision": 0.8698,
+      "support": 36,
+      "predicted_count": 31,
+      "count_error": -5
+    },
+    "brown_rust": {
+      "precision": 0.9333,
+      "recall": 0.7368,
+      "f1": 0.8235,
+      "average_precision": 0.9499,
+      "support": 19,
+      "predicted_count": 15,
+      "count_error": -4
+    },
+    "septoria": {
+      "precision": 0.7931,
+      "recall": 0.8846,
+      "f1": 0.8364,
+      "average_precision": 0.9099,
+      "support": 52,
+      "predicted_count": 58,
+      "count_error": 6
+    },
+    "mildew": {
+      "precision": 0.7586,
+      "recall": 0.9167,
+      "f1": 0.8302,
+      "average_precision": 0.9289,
+      "support": 24,
+      "predicted_count": 29,
+      "count_error": 5
+    }
+  },
+  "confusion_matrix": [
+    [
+      14,
+      0,
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      25,
+      1,
+      8,
+      2
+    ],
+    [
+      2,
+      0,
+      14,
+      1,
+      2
+    ],
+    [
+      0,
+      5,
+      0,
+      46,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      22
+    ]
+  ],
+  "bootstrap": {
+    "rounds": 1000,
+    "seed": 42,
+    "accuracy_95ci": [
+      0.7517,
+      0.8792
+    ],
+    "macro_f1_95ci": [
+      0.7373,
+      0.8795
+    ]
+  }
+}

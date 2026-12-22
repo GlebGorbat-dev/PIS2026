@@ -188,7 +188,15 @@ def main(argv: list[str] | None = None) -> int:
         len(names),
         pretrained=bool(train_config["pretrained"]),
         freeze_backbone=bool(train_config["freeze_backbone"]),
+        architecture=str(train_config.get("architecture", "mobilenet_v3_small")),
     ).to(device)
+    unfreeze_n = int(train_config.get("unfreeze_last_blocks", 0))
+    if unfreeze_n > 0 and getattr(model, "features", None) is not None:
+        blocks = list(model.features)
+        for block in blocks[-unfreeze_n:]:
+            for param in block.parameters():
+                param.requires_grad = True
+        print(f"Разморожены последние блоки backbone: {unfreeze_n} из {len(blocks)}")
     trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
     total = sum(p.numel() for p in model.parameters())
     print(f"Параметров: {total}, обучаемых: {trainable}")

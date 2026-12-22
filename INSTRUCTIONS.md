@@ -39,11 +39,11 @@ pytest -q
 
 | Культура | Файл | Классы |
 | --- | --- | --- |
-| Пшеница | `models/stage4.pt` | healthy, yellow_rust, brown_rust, septoria, mildew |
-| Ячмень | `models/barley.pt` | healthy, brown_rust, ramularia |
+| Пшеница | `models/stage10.pt` | healthy, yellow_rust, brown_rust, septoria, mildew |
+| Ячмень | `models/barley2.pt` | healthy, net_blotch, scald |
 | Кукуруза | `models/maize.pt` | healthy, blight, gray_spot, fall_armyworm |
 
-`models/stage10.pt` — вторая пшеничная модель с этапа 10. На тесте того же архива у неё accuracy 0,819. Сайт её не использует: страница отвечает `models/stage4.pt`.
+`models/stage10.pt` — улучшенная пшеничная модель с этапа 10, accuracy 0,819. Сайт теперь отвечает ею; `stage4.pt` оставлен для сравнения.
 
 `models/crop_gate.pt` — проверка, что на снимке не чужой объект. Болезнь после неё не называется, если кадр уверенно не похож на лист выбранной культуры.
 

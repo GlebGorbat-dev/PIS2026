@@ -1,0 +1,79 @@
+{
+  "baseline_images": 149,
+  "candidate_images": 149,
+  "same_paths": true,
+  "baseline_accuracy": 0.8188,
+  "candidate_accuracy": 0.8121,
+  "baseline_errors": 27,
+  "candidate_errors": 28,
+  "recall": [
+    {
+      "class_name": "brown_rust",
+      "baseline": 0.5789,
+      "candidate": 0.7368
+    },
+    {
+      "class_name": "healthy",
+      "baseline": 0.6667,
+      "candidate": 0.7778
+    },
+    {
+      "class_name": "mildew",
+      "baseline": 0.7917,
+      "candidate": 0.9167
+    },
+    {
+      "class_name": "septoria",
+      "baseline": 0.8654,
+      "candidate": 0.8846
+    },
+    {
+      "class_name": "yellow_rust",
+      "baseline": 0.9722,
+      "candidate": 0.6944
+    }
+  ],
+  "focus_pairs": [
+    {
+      "pair": "septoria -> yellow_rust",
+      "baseline": 5,
+      "candidate": 5,
+      "delta": 0
+    },
+    {
+      "pair": "brown_rust -> yellow_rust",
+      "baseline": 3,
+      "candidate": 0,
+      "delta": -3
+    },
+    {
+      "pair": "septoria -> brown_rust",
+      "baseline": 2,
+      "candidate": 0,
+      "delta": -2
+    },
+    {
+      "pair": "yellow_rust -> septoria",
+      "baseline": 1,
+      "candidate": 8,
+      "delta": 7
+    },
+    {
+      "pair": "brown_rust -> septoria",
+      "baseline": 1,
+      "candidate": 1,
+      "delta": 0
+    }
+  ],
+  "paired_accuracy": {
+    "fixed": 14,
+    "regressed": 15,
+    "delta": -0.0067,
+    "delta_95ci": [
+      -0.074,
+      0.0606
+    ],
+    "rounds": 1000,
+    "seed": 42
+  }
+}

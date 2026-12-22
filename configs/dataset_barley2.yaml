@@ -1,0 +1,34 @@
+crop: barley2
+source:
+  name: "Net Blotch, Leaf Scald and Healthy Malting Barley Leaves"
+  doi: "10.17632/8nzpnwkncp.1"
+  license: "CC-BY-4.0"
+paths:
+  raw_images: Malting_Barley_Dataset/Experiment
+  inventory_csv: data/interim/barley2/inventory.csv
+  duplicates_csv: data/interim/barley2/duplicates.csv
+  clean_csv: data/interim/barley2/clean.csv
+  splits_dir: data/processed/splits/barley2
+  reports_dir: reports/crops/barley2
+classes:
+  healthy:
+    ru: "Здоровый лист"
+    aliases: ["healthy"]
+    symptoms: "Лист ровно-зелёный, без пятен, сетчатого рисунка и бледных ожоговых участков."
+  net_blotch:
+    ru: "Сетчатая пятнистость"
+    aliases: ["net_blotch", "net blotch"]
+    symptoms: "Тёмно-коричневые пятна с характерным сетчатым (net) рисунком тонких линий, часто с жёлтым ореолом. Возбудитель — Pyrenophora teres."
+  scald:
+    ru: "Ринхоспориоз (ожог)"
+    aliases: ["scald", "leaf_scald"]
+    symptoms: "Овальные водянистые пятна, выцветающие до серо-белого центра с тёмно-бурой каймой, будто ошпаренные. Возбудитель — Rhynchosporium."
+quality_filters:
+  min_side_px: 64
+  min_file_bytes: 2048
+  allowed_extensions: [".jpg", ".jpeg", ".png"]
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  random_seed: 42

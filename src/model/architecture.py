@@ -4,12 +4,21 @@ from pathlib import Path
 
 import torch
 from torch import nn
-from torchvision.models import MobileNet_V3_Small_Weights, mobilenet_v3_small
+from torchvision.models import (
+    EfficientNet_B0_Weights,
+    MobileNet_V3_Small_Weights,
+    efficientnet_b0,
+    mobilenet_v3_small,
+)
 
 
-def build_model(num_classes: int, *, pretrained: bool = True, freeze_backbone: bool = False) -> nn.Module:
-    weights = MobileNet_V3_Small_Weights.IMAGENET1K_V1 if pretrained else None
-    model = mobilenet_v3_small(weights=weights)
+def build_model(num_classes: int, *, pretrained: bool = True, freeze_backbone: bool = False, architecture: str = "mobilenet_v3_small") -> nn.Module:
+    if architecture == "efficientnet_b0":
+        weights = EfficientNet_B0_Weights.IMAGENET1K_V1 if pretrained else None
+        model = efficientnet_b0(weights=weights)
+    else:
+        weights = MobileNet_V3_Small_Weights.IMAGENET1K_V1 if pretrained else None
+        model = mobilenet_v3_small(weights=weights)
     in_features = model.classifier[-1].in_features
     model.classifier[-1] = nn.Linear(in_features, num_classes)
     if freeze_backbone:
