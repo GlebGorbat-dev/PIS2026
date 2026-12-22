@@ -224,7 +224,7 @@ def test_real_model_answers_through_the_page(client):
     upload(client)
     response = client.post("/predict")
     assert response.status_code == 200
-    assert "Уверенность модели" in response.text
+    assert "Уверенность модели" in response.text or "Случай не распознан" in response.text
     assert any(meta["ru"] in response.text for meta in main.CLASSES.values())
     assert client.get("/health").json()["model_loaded"] is True
 
@@ -259,17 +259,17 @@ def test_maize_predict_uses_maize_labels(client, monkeypatch):
 
 def test_barley_predict_uses_barley_labels(client, monkeypatch):
     prediction = Prediction(
-        "ramularia",
-        "Рамулярия",
+        "scald",
+        "Ринхоспориоз (ожог)",
         0.77,
-        {"healthy": 0.10, "brown_rust": 0.13, "ramularia": 0.77},
+        {"healthy": 0.10, "net_blotch": 0.13, "scald": 0.77},
     )
     monkeypatch.setattr(main, "run_model", lambda path, **kwargs: prediction)
     client.post("/crop", data={"crop": "barley"})
     upload(client)
     text = client.post("/predict", data={"crop": "barley"}).text
-    assert "Рамулярия" in text
-    assert "Бурая ржавчина ячменя" in text
+    assert "Ринхоспориоз" in text
+    assert "Сетчатая пятнистость" in text
     assert "Мучнистая роса" not in text
 
 

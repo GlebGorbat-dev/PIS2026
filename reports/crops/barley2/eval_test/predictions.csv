@@ -1,0 +1,456 @@
+path,class_name,predicted,confidence,correct,p_healthy,p_net_blotch,p_scald
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7977.JPG,net_blotch,net_blotch,0.8453,True,0.009,0.8453,0.1457
+Malting_Barley_Dataset/Experiment/Scald/IMG_6726.JPG,scald,scald,0.8867,True,0.0,0.1133,0.8867
+Malting_Barley_Dataset/Experiment/Scald/IMG_8194.JPG,scald,scald,0.941,True,0.0,0.059,0.941
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7537.JPG,net_blotch,net_blotch,0.9943,True,0.0003,0.9943,0.0054
+Malting_Barley_Dataset/Experiment/Scald/IMG_7423.JPG,scald,scald,0.9371,True,0.0,0.0629,0.9371
+Malting_Barley_Dataset/Experiment/Scald/IMG_7336.JPG,scald,scald,0.9654,True,0.0,0.0346,0.9654
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0573.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0667.JPG,healthy,healthy,0.9997,True,0.9997,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7815.JPG,scald,scald,0.8018,True,1e-04,0.1981,0.8018
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0142.JPG,net_blotch,net_blotch,0.7706,True,0.0016,0.7706,0.2278
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1837.JPG,net_blotch,net_blotch,0.9997,True,0.0,0.9997,0.0003
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0592.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_1599.JPG,scald,scald,0.9921,True,0.0,0.0079,0.9921
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7326.JPG,net_blotch,net_blotch,0.6356,True,0.0007,0.6356,0.3636
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9456.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7860.JPG,net_blotch,net_blotch,0.8249,True,0.0036,0.8249,0.1715
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6678.JPG,net_blotch,net_blotch,0.9912,True,0.0005,0.9912,0.0083
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9567.JPG,healthy,healthy,0.9459,True,0.9459,0.054,0.0002
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7255.JPG,net_blotch,scald,0.9633,False,0.0,0.0366,0.9633
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1856.JPG,healthy,healthy,0.9995,True,0.9995,0.0005,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1817.JPG,net_blotch,net_blotch,0.9318,True,0.0,0.9318,0.0682
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7868.JPG,net_blotch,net_blotch,0.8827,True,0.0,0.8827,0.1173
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9489.JPG,healthy,healthy,0.9976,True,0.9976,0.0023,1e-04
+Malting_Barley_Dataset/Experiment/Scald/IMG_7809.JPG,scald,scald,0.8328,True,0.0013,0.1659,0.8328
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6420.JPG,net_blotch,net_blotch,0.9767,True,0.0018,0.9767,0.0215
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0814.JPG,healthy,healthy,0.9597,True,0.9597,0.0261,0.0142
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9710.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0709.JPG,healthy,healthy,0.9992,True,0.9992,0.0007,1e-04
+Malting_Barley_Dataset/Experiment/Scald/IMG_6904.JPG,scald,scald,0.9985,True,0.0,0.0015,0.9985
+Malting_Barley_Dataset/Experiment/Scald/IMG_8106.JPG,scald,scald,0.9137,True,0.0,0.0863,0.9137
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0686.JPG,healthy,healthy,0.9999,True,0.9999,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_8000.JPG,net_blotch,net_blotch,0.863,True,0.0024,0.863,0.1346
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7584.JPG,net_blotch,net_blotch,0.9724,True,0.0002,0.9724,0.0274
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8324.JPG,healthy,healthy,0.9995,True,0.9995,0.0004,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0563.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7235.JPG,scald,net_blotch,0.5523,False,0.0007,0.5523,0.447
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7695.JPG,net_blotch,net_blotch,0.7482,True,0.0005,0.7482,0.2513
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7985.JPG,net_blotch,net_blotch,0.8639,True,0.0013,0.8639,0.1347
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7504.JPG,net_blotch,net_blotch,0.8631,True,1e-04,0.8631,0.1368
+Malting_Barley_Dataset/Experiment/Scald/IMG_7784.JPG,scald,scald,0.9691,True,0.0009,0.03,0.9691
+Malting_Barley_Dataset/Experiment/Scald/IMG_6711.JPG,scald,net_blotch,0.7936,False,0.0,0.7936,0.2064
+Malting_Barley_Dataset/Experiment/Scald/IMG_8220.JPG,scald,scald,0.9684,True,0.0,0.0316,0.9684
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6796.JPG,net_blotch,net_blotch,0.8325,True,1e-04,0.8325,0.1674
+Malting_Barley_Dataset/Experiment/Scald/IMG_6627.JPG,scald,scald,0.9944,True,0.0,0.0056,0.9944
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9582.JPG,healthy,healthy,0.9992,True,0.9992,0.0008,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0729.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0878.JPG,healthy,healthy,0.9876,True,0.9876,0.0075,0.0049
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8303.JPG,healthy,healthy,0.9983,True,0.9983,0.0017,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0501.JPG,healthy,healthy,0.9958,True,0.9958,0.0041,1e-04
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7555.JPG,net_blotch,net_blotch,0.9936,True,0.001,0.9936,0.0054
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7101.JPG,net_blotch,net_blotch,0.9188,True,1e-04,0.9188,0.0811
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1815.JPG,net_blotch,net_blotch,0.9522,True,0.0,0.9522,0.0478
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8271.JPG,healthy,healthy,0.9997,True,0.9997,0.0003,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_8214.JPG,scald,scald,0.9993,True,0.0,0.0007,0.9993
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7692.JPG,net_blotch,net_blotch,0.8654,True,0.0002,0.8654,0.1344
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8262.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7623.JPG,net_blotch,net_blotch,0.9883,True,0.0104,0.9883,0.0013
+Malting_Barley_Dataset/Experiment/Scald/IMG_7195.JPG,scald,scald,0.6721,True,0.0,0.3279,0.6721
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6827.JPG,net_blotch,scald,0.7337,False,0.0006,0.2657,0.7337
+Malting_Barley_Dataset/Experiment/Scald/IMG_7242.JPG,scald,scald,0.7701,True,0.0,0.2298,0.7701
+Malting_Barley_Dataset/Experiment/Scald/IMG_8041.JPG,scald,scald,0.9144,True,0.0,0.0856,0.9144
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0397.JPG,healthy,healthy,0.9931,True,0.9931,0.0069,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8291.JPG,healthy,healthy,0.9997,True,0.9997,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9701.JPG,healthy,healthy,0.9989,True,0.9989,0.0007,0.0005
+Malting_Barley_Dataset/Experiment/Scald/IMG_7392.JPG,scald,scald,0.8071,True,0.0,0.1929,0.8071
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1814.JPG,net_blotch,net_blotch,0.9887,True,0.0,0.9887,0.0113
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0540.JPG,healthy,healthy,0.9992,True,0.9992,0.0008,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7957.JPG,net_blotch,net_blotch,0.974,True,0.0005,0.974,0.0255
+Malting_Barley_Dataset/Experiment/Scald/IMG_7807.JPG,scald,scald,0.81,True,0.0027,0.1873,0.81
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1891.JPG,healthy,healthy,0.9996,True,0.9996,0.0004,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0616.JPG,healthy,healthy,0.9987,True,0.9987,0.0013,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_8182.JPG,scald,scald,0.9844,True,0.0004,0.0152,0.9844
+Malting_Barley_Dataset/Experiment/Scald/IMG_7742.JPG,scald,scald,0.8591,True,0.002,0.1389,0.8591
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1704.JPG,net_blotch,net_blotch,0.7641,True,0.0,0.7641,0.2359
+Malting_Barley_Dataset/Experiment/Scald/IMG_6824.JPG,scald,scald,0.5612,True,1e-04,0.4387,0.5612
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9591.JPG,healthy,healthy,0.9971,True,0.9971,0.0028,1e-04
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9704.JPG,healthy,healthy,0.9992,True,0.9992,0.0006,1e-04
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0522.JPG,healthy,healthy,0.9971,True,0.9971,0.0028,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1635.JPG,net_blotch,net_blotch,0.9971,True,0.0,0.9971,0.0029
+Malting_Barley_Dataset/Experiment/Scald/IMG_6668.JPG,scald,scald,0.5371,True,0.0,0.4629,0.5371
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1743.JPG,net_blotch,net_blotch,0.9041,True,0.0,0.9041,0.0959
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0170.JPG,net_blotch,net_blotch,0.6967,True,0.0028,0.6967,0.3004
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0386.JPG,healthy,healthy,0.9945,True,0.9945,0.0053,0.0002
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9699.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1674.JPG,net_blotch,net_blotch,0.9972,True,0.0,0.9972,0.0028
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0873.JPG,healthy,healthy,0.9981,True,0.9981,0.0018,1e-04
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1820.JPG,net_blotch,net_blotch,0.9979,True,0.0,0.9979,0.0021
+Malting_Barley_Dataset/Experiment/Scald/IMG_7804.JPG,scald,net_blotch,0.8712,False,0.0156,0.8712,0.1132
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0443.JPG,healthy,healthy,0.9336,True,0.9336,0.0623,0.0041
+Malting_Barley_Dataset/Experiment/Scald/IMG_7427.JPG,scald,scald,0.9998,True,0.0,0.0002,0.9998
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6416.JPG,net_blotch,scald,0.5399,False,0.0448,0.4153,0.5399
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1836.JPG,net_blotch,net_blotch,0.9979,True,0.0,0.9979,0.0021
+Malting_Barley_Dataset/Experiment/Scald/IMG_0072.JPG,scald,scald,0.9961,True,0.0,0.0039,0.9961
+Malting_Barley_Dataset/Experiment/Scald/IMG_0119.JPG,scald,scald,0.986,True,0.0,0.014,0.986
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7529.JPG,net_blotch,net_blotch,0.9552,True,0.0004,0.9552,0.0444
+Malting_Barley_Dataset/Experiment/Scald/IMG_6884.JPG,scald,net_blotch,0.7077,False,0.0,0.7077,0.2923
+Malting_Barley_Dataset/Experiment/Scald/IMG_7285.JPG,scald,net_blotch,0.7302,False,0.0,0.7302,0.2698
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6614.JPG,net_blotch,scald,0.867,False,0.0,0.133,0.867
+Malting_Barley_Dataset/Experiment/Scald/IMG_7318.JPG,scald,net_blotch,0.7039,False,0.0005,0.7039,0.2956
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1888.JPG,healthy,healthy,0.9992,True,0.9992,0.0008,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0626.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1782.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7171.JPG,scald,scald,0.9989,True,0.0,0.0011,0.9989
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0515.JPG,healthy,healthy,0.8367,True,0.8367,0.1586,0.0047
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1628.JPG,net_blotch,net_blotch,0.9987,True,0.0,0.9987,0.0013
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7959.JPG,net_blotch,net_blotch,0.7772,True,0.1279,0.7772,0.095
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9620.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7431.JPG,scald,scald,0.6493,True,1e-04,0.3506,0.6493
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1645.JPG,net_blotch,scald,0.5992,False,1e-04,0.4007,0.5992
+Malting_Barley_Dataset/Experiment/Scald/IMG_7234.JPG,scald,scald,0.9735,True,0.0,0.0265,0.9735
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0732.JPG,healthy,healthy,0.981,True,0.981,0.019,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6619.JPG,net_blotch,net_blotch,0.9839,True,1e-04,0.9839,0.016
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0861.JPG,healthy,healthy,0.9918,True,0.9918,0.0079,0.0003
+Malting_Barley_Dataset/Experiment/Scald/IMG_7450.JPG,scald,scald,0.7951,True,0.0,0.2049,0.7951
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0687.JPG,healthy,healthy,0.9984,True,0.9984,0.0016,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1876.JPG,healthy,healthy,0.9974,True,0.9974,0.0026,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8232.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_0064.JPG,scald,scald,0.9031,True,0.0,0.0969,0.9031
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0511.JPG,healthy,healthy,0.968,True,0.968,0.0277,0.0043
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1629.JPG,net_blotch,net_blotch,0.9904,True,0.0,0.9904,0.0096
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1721.JPG,net_blotch,net_blotch,0.9989,True,0.0,0.9989,0.0011
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7972.JPG,net_blotch,net_blotch,0.9674,True,0.0002,0.9674,0.0325
+Malting_Barley_Dataset/Experiment/Scald/IMG_6764.JPG,scald,scald,0.8816,True,0.0,0.1184,0.8816
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0370.JPG,healthy,healthy,0.9995,True,0.9995,0.0005,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_6915.JPG,scald,net_blotch,0.6211,False,0.0,0.6211,0.3789
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7698.JPG,net_blotch,net_blotch,0.9348,True,0.0131,0.9348,0.0521
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1787.JPG,healthy,healthy,0.9987,True,0.9987,0.0012,1e-04
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7532.JPG,net_blotch,net_blotch,0.9598,True,0.0,0.9598,0.0402
+Malting_Barley_Dataset/Experiment/Scald/IMG_8166.JPG,scald,scald,0.9942,True,0.0,0.0058,0.9942
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9663.JPG,healthy,healthy,0.9969,True,0.9969,0.003,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8288.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0203.JPG,net_blotch,net_blotch,0.958,True,0.0003,0.958,0.0417
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9475.JPG,healthy,healthy,0.966,True,0.966,0.0338,1e-04
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9587.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7435.JPG,scald,scald,0.9767,True,0.0,0.0233,0.9767
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1656.JPG,net_blotch,net_blotch,0.9729,True,0.0,0.9729,0.0271
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9484.JPG,healthy,healthy,0.971,True,0.971,0.0287,0.0003
+Malting_Barley_Dataset/Experiment/Scald/IMG_7312.JPG,scald,scald,0.5727,True,0.0021,0.4252,0.5727
+Malting_Barley_Dataset/Experiment/Scald/IMG_1589.JPG,scald,scald,0.9977,True,0.0,0.0023,0.9977
+Malting_Barley_Dataset/Experiment/Scald/IMG_6862.JPG,scald,scald,0.8173,True,0.0,0.1827,0.8173
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0503.JPG,healthy,healthy,0.995,True,0.995,0.0049,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0334.JPG,healthy,healthy,0.9918,True,0.9918,0.0073,0.0009
+Malting_Barley_Dataset/Experiment/Scald/IMG_7258.JPG,scald,scald,0.592,True,0.0,0.408,0.592
+Malting_Barley_Dataset/Experiment/Scald/IMG_7496.JPG,scald,scald,0.7379,True,0.0,0.2621,0.7379
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7570.JPG,net_blotch,net_blotch,0.9965,True,0.0,0.9965,0.0035
+Malting_Barley_Dataset/Experiment/Scald/IMG_7188.JPG,scald,net_blotch,0.5599,False,0.0,0.5599,0.44
+Malting_Barley_Dataset/Experiment/Scald/IMG_7800.JPG,scald,scald,0.9857,True,0.0,0.0143,0.9857
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6444.JPG,net_blotch,net_blotch,0.8194,True,0.001,0.8194,0.1796
+Malting_Barley_Dataset/Experiment/Scald/IMG_7120.JPG,scald,scald,0.7805,True,0.0,0.2195,0.7805
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9527.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6634.JPG,net_blotch,net_blotch,0.6264,True,0.0,0.6264,0.3735
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0670.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7750.JPG,scald,scald,0.9663,True,0.0,0.0337,0.9663
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7510.JPG,net_blotch,net_blotch,0.8346,True,0.0002,0.8346,0.1652
+Malting_Barley_Dataset/Experiment/Scald/IMG_7424.JPG,scald,scald,0.9938,True,0.0,0.0062,0.9938
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9453.JPG,healthy,healthy,0.9996,True,0.9996,0.0004,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_6870.JPG,scald,net_blotch,0.9758,False,0.0028,0.9758,0.0213
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0323.JPG,healthy,healthy,0.9909,True,0.9909,0.0081,0.001
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6710.JPG,net_blotch,net_blotch,0.6921,True,0.0,0.6921,0.3079
+Malting_Barley_Dataset/Experiment/Scald/IMG_1549.JPG,scald,scald,0.9121,True,1e-04,0.0878,0.9121
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0885.JPG,healthy,healthy,0.9998,True,0.9998,1e-04,1e-04
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7677.JPG,net_blotch,net_blotch,0.7166,True,0.0003,0.7166,0.2831
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1783.JPG,net_blotch,net_blotch,0.9793,True,0.0,0.9793,0.0207
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0128.JPG,net_blotch,net_blotch,0.9642,True,0.0005,0.9642,0.0353
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0293.JPG,healthy,healthy,0.9997,True,0.9997,0.0003,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_6828.JPG,scald,scald,0.723,True,0.0,0.277,0.723
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0223.JPG,net_blotch,net_blotch,0.5353,True,0.2525,0.5353,0.2122
+Malting_Barley_Dataset/Experiment/Scald/IMG_7274.JPG,scald,scald,0.5608,True,0.0,0.4392,0.5608
+Malting_Barley_Dataset/Experiment/Scald/IMG_8118.JPG,scald,net_blotch,0.8462,False,0.1046,0.8462,0.0493
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0521.JPG,healthy,healthy,0.8373,True,0.8373,0.1306,0.0321
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1676.JPG,net_blotch,net_blotch,0.9726,True,0.0,0.9726,0.0274
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0451.JPG,healthy,healthy,0.7899,True,0.7899,0.2099,0.0002
+Malting_Barley_Dataset/Experiment/Scald/IMG_0116.JPG,scald,scald,0.7502,True,0.0012,0.2486,0.7502
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6799.JPG,net_blotch,net_blotch,0.9538,True,0.0006,0.9538,0.0456
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9671.JPG,healthy,healthy,0.9961,True,0.9961,0.0039,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7728.JPG,scald,scald,0.8333,True,0.0,0.1667,0.8333
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6611.JPG,net_blotch,scald,0.6855,False,0.0,0.3145,0.6855
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7209.JPG,net_blotch,net_blotch,0.9936,True,0.0,0.9936,0.0064
+Malting_Barley_Dataset/Experiment/Scald/IMG_0069.JPG,scald,scald,0.9593,True,0.0,0.0407,0.9593
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0166.JPG,net_blotch,healthy,0.952,False,0.952,0.047,0.001
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1883.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1697.JPG,net_blotch,net_blotch,0.9722,True,0.0002,0.9722,0.0277
+Malting_Barley_Dataset/Experiment/Scald/IMG_7464.JPG,scald,net_blotch,0.9831,False,0.0,0.9831,0.0169
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7686.JPG,net_blotch,net_blotch,0.9407,True,0.0069,0.9407,0.0524
+Malting_Barley_Dataset/Experiment/Scald/IMG_6789.JPG,scald,scald,0.7511,True,0.0,0.2489,0.7511
+Malting_Barley_Dataset/Experiment/Scald/IMG_6897.JPG,scald,scald,0.9917,True,0.0,0.0083,0.9917
+Malting_Barley_Dataset/Experiment/Scald/IMG_8036.JPG,scald,scald,0.9975,True,0.0,0.0025,0.9975
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6433.JPG,net_blotch,net_blotch,0.9497,True,0.0341,0.9497,0.0163
+Malting_Barley_Dataset/Experiment/Scald/IMG_8213.JPG,scald,scald,0.9992,True,0.0,0.0008,0.9992
+Malting_Barley_Dataset/Experiment/Scald/IMG_7752.JPG,scald,net_blotch,0.6275,False,0.0,0.6275,0.3725
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0565.JPG,healthy,healthy,0.9942,True,0.9942,0.0058,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0191.JPG,net_blotch,scald,0.6405,False,1e-04,0.3594,0.6405
+Malting_Barley_Dataset/Experiment/Scald/IMG_7198.JPG,scald,net_blotch,0.9338,False,0.0102,0.9338,0.0559
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0488.JPG,healthy,healthy,0.999,True,0.999,0.001,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7515.JPG,net_blotch,net_blotch,0.9861,True,0.0005,0.9861,0.0134
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0459.JPG,healthy,healthy,0.9635,True,0.9635,0.0365,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0504.JPG,healthy,healthy,0.9937,True,0.9937,0.0063,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1887.JPG,healthy,healthy,0.9966,True,0.9966,0.0034,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6537.JPG,net_blotch,net_blotch,0.524,True,0.0374,0.524,0.4386
+Malting_Barley_Dataset/Experiment/Scald/IMG_7780.JPG,scald,scald,0.9948,True,0.0,0.0052,0.9948
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7834.JPG,net_blotch,net_blotch,0.7346,True,0.0016,0.7346,0.2639
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6817.JPG,net_blotch,net_blotch,0.9843,True,0.0002,0.9843,0.0155
+Malting_Barley_Dataset/Experiment/Scald/IMG_6753.JPG,scald,scald,0.9625,True,0.0,0.0375,0.9625
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1691.JPG,net_blotch,net_blotch,0.9699,True,0.0063,0.9699,0.0238
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0664.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7125.JPG,scald,scald,0.9965,True,0.0,0.0035,0.9965
+Malting_Barley_Dataset/Experiment/Scald/IMG_8173.JPG,scald,scald,0.9761,True,0.0,0.0239,0.9761
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7214.JPG,net_blotch,net_blotch,0.5811,True,0.001,0.5811,0.4179
+Malting_Barley_Dataset/Experiment/Scald/IMG_7206.JPG,scald,net_blotch,0.6799,False,0.0005,0.6799,0.3196
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0559.JPG,healthy,healthy,0.9974,True,0.9974,0.0015,0.0011
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0450.JPG,healthy,healthy,0.9994,True,0.9994,0.0006,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7768.JPG,scald,net_blotch,0.5517,False,0.0,0.5517,0.4483
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8305.JPG,healthy,healthy,0.9994,True,0.9994,0.0005,0.0002
+Malting_Barley_Dataset/Experiment/Scald/IMG_1528.JPG,scald,scald,0.5531,True,0.0005,0.4464,0.5531
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0447.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0225.JPG,net_blotch,net_blotch,0.9475,True,0.0045,0.9475,0.0479
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0512.JPG,healthy,healthy,0.9995,True,0.9995,0.0005,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0568.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_8169.JPG,scald,scald,0.995,True,0.0,0.005,0.995
+Malting_Barley_Dataset/Experiment/Scald/IMG_1525.JPG,scald,scald,0.9984,True,0.0,0.0016,0.9984
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7559.JPG,net_blotch,net_blotch,0.9833,True,0.0028,0.9833,0.014
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0558.JPG,healthy,healthy,0.5998,True,0.5998,0.3966,0.0036
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7841.JPG,net_blotch,net_blotch,0.9643,True,0.007,0.9643,0.0287
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0381.JPG,healthy,healthy,0.9791,True,0.9791,0.0164,0.0045
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7292.JPG,net_blotch,net_blotch,0.9333,True,1e-04,0.9333,0.0666
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8241.JPG,healthy,healthy,0.9951,True,0.9951,0.0049,1e-04
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0155.JPG,net_blotch,net_blotch,0.9826,True,1e-04,0.9826,0.0173
+Malting_Barley_Dataset/Experiment/Scald/IMG_7820.JPG,scald,scald,0.9172,True,0.0002,0.0826,0.9172
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_8027.JPG,net_blotch,net_blotch,0.7714,True,0.0002,0.7714,0.2284
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7649.JPG,net_blotch,net_blotch,0.9969,True,0.0009,0.9969,0.0023
+Malting_Barley_Dataset/Experiment/Scald/IMG_1513.JPG,scald,scald,0.9693,True,0.0,0.0307,0.9693
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7951.JPG,net_blotch,net_blotch,0.9647,True,0.0002,0.9647,0.0351
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0685.JPG,healthy,healthy,0.9995,True,0.9995,0.0004,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6761.JPG,net_blotch,net_blotch,0.9296,True,0.0002,0.9296,0.0702
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9708.JPG,healthy,healthy,0.5856,True,0.5856,0.4088,0.0055
+Malting_Barley_Dataset/Experiment/Scald/IMG_0041.JPG,scald,scald,0.7901,True,0.0007,0.2093,0.7901
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7829.JPG,net_blotch,net_blotch,0.9502,True,0.0428,0.9502,0.007
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9540.JPG,healthy,healthy,0.9995,True,0.9995,0.0005,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9712.JPG,healthy,healthy,0.9991,True,0.9991,0.0004,0.0004
+Malting_Barley_Dataset/Experiment/Scald/IMG_7387.JPG,scald,scald,0.9735,True,0.0,0.0265,0.9735
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0220.JPG,net_blotch,net_blotch,0.9811,True,0.0,0.9811,0.0189
+Malting_Barley_Dataset/Experiment/Scald/IMG_0093.JPG,scald,net_blotch,0.9352,False,1e-04,0.9352,0.0648
+Malting_Barley_Dataset/Experiment/Scald/IMG_7420.JPG,scald,scald,0.9805,True,0.0,0.0195,0.9805
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_8003.JPG,net_blotch,net_blotch,0.7642,True,0.0005,0.7642,0.2352
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9563.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7612.JPG,net_blotch,net_blotch,0.9363,True,0.0,0.9363,0.0636
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7960.JPG,net_blotch,net_blotch,0.7016,True,0.0014,0.7016,0.2971
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7602.JPG,net_blotch,net_blotch,0.8331,True,0.0,0.8331,0.1669
+Malting_Barley_Dataset/Experiment/Scald/IMG_6724.JPG,scald,scald,0.755,True,0.0,0.2449,0.755
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7184.JPG,net_blotch,scald,0.6768,False,0.0058,0.3174,0.6768
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0376.JPG,healthy,healthy,0.9979,True,0.9979,0.0021,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7460.JPG,scald,scald,0.9282,True,1e-04,0.0717,0.9282
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1785.JPG,net_blotch,net_blotch,0.9716,True,0.0,0.9716,0.0284
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0410.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0538.JPG,healthy,healthy,0.9948,True,0.9948,0.0052,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7213.JPG,net_blotch,net_blotch,0.7603,True,0.0008,0.7603,0.2389
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6413.JPG,net_blotch,net_blotch,0.9225,True,0.0634,0.9225,0.0141
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0212.JPG,net_blotch,net_blotch,0.9673,True,1e-04,0.9673,0.0327
+Malting_Barley_Dataset/Experiment/Scald/IMG_8073.JPG,scald,scald,0.9982,True,0.0,0.0018,0.9982
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8317.JPG,healthy,healthy,0.9996,True,0.9996,1e-04,0.0002
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7883.JPG,net_blotch,net_blotch,0.9699,True,0.0,0.9699,0.0301
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6632.JPG,net_blotch,net_blotch,0.9398,True,0.006,0.9398,0.0542
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9479.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7210.JPG,net_blotch,net_blotch,0.6399,True,0.0174,0.6399,0.3427
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9452.JPG,healthy,healthy,0.9723,True,0.9723,0.0276,1e-04
+Malting_Barley_Dataset/Experiment/Scald/IMG_7730.JPG,scald,scald,0.9824,True,0.0,0.0176,0.9824
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7579.JPG,net_blotch,net_blotch,0.9836,True,0.0011,0.9836,0.0154
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0377.JPG,healthy,healthy,0.8191,True,0.8191,0.1802,0.0007
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1849.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6467.JPG,net_blotch,net_blotch,0.8762,True,0.0083,0.8762,0.1155
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9607.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0659.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7773.JPG,scald,scald,0.6924,True,0.0023,0.3053,0.6924
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7873.JPG,net_blotch,net_blotch,0.9885,True,0.0,0.9885,0.0115
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1769.JPG,net_blotch,net_blotch,0.9967,True,0.0005,0.9967,0.0028
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0507.JPG,healthy,healthy,0.9979,True,0.9979,0.0021,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_6637.JPG,scald,scald,0.9248,True,0.0,0.0752,0.9248
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1681.JPG,net_blotch,net_blotch,0.9937,True,0.0,0.9937,0.0063
+Malting_Barley_Dataset/Experiment/Scald/IMG_7413.JPG,scald,scald,0.9885,True,0.0,0.0115,0.9885
+Malting_Barley_Dataset/Experiment/Scald/IMG_7131.JPG,scald,scald,0.9985,True,0.0,0.0015,0.9985
+Malting_Barley_Dataset/Experiment/Scald/IMG_6693.JPG,scald,scald,0.699,True,1e-04,0.3008,0.699
+Malting_Barley_Dataset/Experiment/Scald/IMG_7314.JPG,scald,scald,0.9215,True,0.0,0.0785,0.9215
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0854.JPG,healthy,healthy,0.9995,True,0.9995,0.0005,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0646.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0526.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6833.JPG,net_blotch,net_blotch,0.5707,True,0.0,0.5707,0.4293
+Malting_Barley_Dataset/Experiment/Scald/IMG_7303.JPG,scald,scald,0.9912,True,0.0,0.0088,0.9912
+Malting_Barley_Dataset/Experiment/Scald/IMG_1608.JPG,scald,scald,0.9996,True,0.0,0.0004,0.9996
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8316.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0759.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7354.JPG,net_blotch,scald,0.917,False,0.0,0.083,0.917
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0820.JPG,healthy,healthy,0.9932,True,0.9932,0.0057,0.0011
+Malting_Barley_Dataset/Experiment/Scald/IMG_7484.JPG,scald,net_blotch,0.7244,False,0.0,0.7244,0.2755
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6442.JPG,net_blotch,net_blotch,0.9842,True,0.0003,0.9842,0.0155
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9687.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1714.JPG,net_blotch,net_blotch,0.9809,True,0.0,0.9809,0.0191
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6836.JPG,net_blotch,net_blotch,0.836,True,1e-04,0.836,0.1639
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7717.JPG,net_blotch,scald,0.5634,False,0.0004,0.4362,0.5634
+Malting_Barley_Dataset/Experiment/Scald/IMG_8065.JPG,scald,scald,0.9996,True,0.0,0.0004,0.9996
+Malting_Barley_Dataset/Experiment/Scald/IMG_6877.JPG,scald,scald,0.9977,True,0.0,0.0023,0.9977
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6629.JPG,net_blotch,net_blotch,0.9029,True,0.0131,0.9029,0.084
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1638.JPG,net_blotch,net_blotch,0.9964,True,0.0,0.9964,0.0036
+Malting_Barley_Dataset/Experiment/Scald/IMG_8150.JPG,scald,scald,0.9896,True,0.0,0.0104,0.9896
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7565.JPG,net_blotch,net_blotch,0.9854,True,0.001,0.9854,0.0137
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1618.JPG,net_blotch,net_blotch,0.809,True,0.0,0.809,0.191
+Malting_Barley_Dataset/Experiment/Scald/IMG_7823.JPG,scald,net_blotch,0.998,False,1e-04,0.998,0.0018
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6508.JPG,net_blotch,net_blotch,0.8279,True,0.0004,0.8279,0.1717
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9460.JPG,healthy,healthy,0.9956,True,0.9956,0.0044,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7871.JPG,net_blotch,net_blotch,0.9955,True,1e-04,0.9955,0.0045
+Malting_Barley_Dataset/Experiment/Scald/IMG_8206.JPG,scald,scald,0.9585,True,0.0,0.0415,0.9585
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9575.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_8057.JPG,scald,net_blotch,0.6655,False,0.0073,0.6655,0.3272
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0352.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7817.JPG,scald,scald,0.9952,True,0.0,0.0048,0.9952
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7939.JPG,net_blotch,net_blotch,0.914,True,0.0,0.914,0.0859
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6701.JPG,net_blotch,net_blotch,0.7673,True,0.0,0.7673,0.2327
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0346.JPG,healthy,healthy,0.9997,True,0.9997,0.0003,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_8130.JPG,scald,scald,0.9906,True,0.0,0.0094,0.9906
+Malting_Barley_Dataset/Experiment/Scald/IMG_0112.JPG,scald,scald,0.695,True,0.0,0.305,0.695
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0149.JPG,net_blotch,net_blotch,0.9988,True,0.0,0.9988,0.0011
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0770.JPG,healthy,healthy,0.9995,True,0.9995,0.0004,1e-04
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8269.JPG,healthy,healthy,0.9826,True,0.9826,0.0173,1e-04
+Malting_Barley_Dataset/Experiment/Scald/IMG_8204.JPG,scald,scald,0.9777,True,0.0,0.0223,0.9777
+Malting_Barley_Dataset/Experiment/Scald/IMG_6898.JPG,scald,scald,0.9753,True,1e-04,0.0246,0.9753
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7905.JPG,net_blotch,net_blotch,0.9815,True,0.0,0.9815,0.0185
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0169.JPG,net_blotch,net_blotch,0.9412,True,1e-04,0.9412,0.0587
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7613.JPG,net_blotch,net_blotch,0.9771,True,0.0,0.9771,0.0229
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0638.JPG,healthy,healthy,0.9997,True,0.9997,0.0003,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0430.JPG,healthy,healthy,0.9989,True,0.9989,0.0011,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0677.JPG,healthy,healthy,0.9997,True,0.9997,0.0002,1e-04
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0360.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6450.JPG,net_blotch,net_blotch,0.8963,True,0.0049,0.8963,0.0988
+Malting_Barley_Dataset/Experiment/Scald/IMG_6638.JPG,scald,scald,0.9105,True,0.0,0.0895,0.9105
+Malting_Barley_Dataset/Experiment/Scald/IMG_6853.JPG,scald,scald,0.5268,True,0.0,0.4732,0.5268
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8274.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_6797.JPG,scald,scald,0.57,True,0.0,0.43,0.57
+Malting_Barley_Dataset/Experiment/Scald/IMG_0113.JPG,scald,scald,0.8765,True,0.0095,0.114,0.8765
+Malting_Barley_Dataset/Experiment/Scald/IMG_6615.JPG,scald,scald,0.7919,True,0.0,0.2081,0.7919
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0181.JPG,net_blotch,scald,0.811,False,0.0,0.189,0.811
+Malting_Barley_Dataset/Experiment/Scald/IMG_6866.JPG,scald,scald,0.8522,True,0.0,0.1478,0.8522
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0304.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6684.JPG,net_blotch,healthy,0.622,False,0.622,0.3744,0.0037
+Malting_Barley_Dataset/Experiment/Scald/IMG_6794.JPG,scald,scald,0.744,True,0.0,0.256,0.744
+Malting_Barley_Dataset/Experiment/Scald/IMG_6687.JPG,scald,scald,0.998,True,0.0,0.002,0.998
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9525.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7466.JPG,net_blotch,net_blotch,0.8889,True,0.0,0.8889,0.1111
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0350.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_6778.JPG,scald,net_blotch,0.9619,False,0.0002,0.9619,0.0379
+Malting_Barley_Dataset/Experiment/Scald/IMG_6861.JPG,scald,scald,0.9105,True,0.0,0.0895,0.9105
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9524.JPG,healthy,healthy,0.999,True,0.999,0.0009,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9649.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_1506.JPG,scald,net_blotch,0.6123,False,0.001,0.6123,0.3867
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7581.JPG,net_blotch,scald,0.7173,False,0.0,0.2827,0.7173
+Malting_Barley_Dataset/Experiment/Scald/IMG_1587.JPG,scald,scald,0.9906,True,0.0,0.0094,0.9906
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1826.JPG,net_blotch,net_blotch,0.9729,True,0.0018,0.9729,0.0253
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8284.JPG,healthy,healthy,0.9972,True,0.9972,0.0028,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0849.JPG,healthy,healthy,0.9998,True,0.9998,0.0,0.0002
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0426.JPG,healthy,healthy,0.9901,True,0.9901,0.0099,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_8185.JPG,scald,scald,0.9639,True,0.0003,0.0358,0.9639
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0769.JPG,healthy,healthy,0.998,True,0.998,0.0018,1e-04
+Malting_Barley_Dataset/Experiment/Scald/IMG_8191.JPG,scald,scald,0.9915,True,0.0,0.0085,0.9915
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1664.JPG,net_blotch,net_blotch,0.9951,True,0.0,0.9951,0.0049
+Malting_Barley_Dataset/Experiment/Scald/IMG_1505.JPG,scald,scald,0.9751,True,1e-04,0.0247,0.9751
+Malting_Barley_Dataset/Experiment/Scald/IMG_1594.JPG,scald,scald,0.9754,True,1e-04,0.0245,0.9754
+Malting_Barley_Dataset/Experiment/Scald/IMG_7117.JPG,scald,scald,0.9996,True,0.0,0.0004,0.9996
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0321.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0510.JPG,healthy,healthy,0.9996,True,0.9996,0.0004,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0359.JPG,healthy,healthy,0.9639,True,0.9639,0.018,0.0181
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9492.JPG,healthy,healthy,0.9833,True,0.9833,0.0165,0.0002
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0481.JPG,healthy,healthy,0.9986,True,0.9986,0.0014,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_1582.JPG,scald,scald,0.9988,True,0.0003,0.0009,0.9988
+Malting_Barley_Dataset/Experiment/Scald/IMG_6736.JPG,scald,scald,0.7931,True,0.0,0.2069,0.7931
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6830.JPG,net_blotch,net_blotch,0.8108,True,0.0178,0.8108,0.1714
+Malting_Barley_Dataset/Experiment/Scald/IMG_8101.JPG,scald,scald,0.6643,True,0.0005,0.3352,0.6643
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0588.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_1537.JPG,scald,scald,0.9491,True,0.0,0.0509,0.9491
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7975.JPG,net_blotch,net_blotch,0.9839,True,0.0006,0.9839,0.0155
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6651.JPG,net_blotch,net_blotch,0.9948,True,0.0028,0.9948,0.0023
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9695.JPG,healthy,healthy,0.9936,True,0.9936,0.0049,0.0014
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0617.JPG,healthy,healthy,0.999,True,0.999,0.001,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8234.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0704.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7607.JPG,net_blotch,net_blotch,0.9392,True,0.0063,0.9392,0.0545
+Malting_Barley_Dataset/Experiment/Scald/IMG_7086.JPG,scald,scald,0.9858,True,0.0,0.0142,0.9858
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9548.JPG,healthy,healthy,0.9997,True,0.9997,0.0003,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1809.JPG,net_blotch,net_blotch,0.7932,True,0.0,0.7932,0.2068
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9681.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7367.JPG,scald,net_blotch,0.5403,False,0.0,0.5403,0.4597
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7288.JPG,net_blotch,scald,0.9611,False,0.0,0.0389,0.9611
+Malting_Barley_Dataset/Experiment/Scald/IMG_7439.JPG,scald,scald,0.9716,True,0.0,0.0284,0.9716
+Malting_Barley_Dataset/Experiment/Scald/IMG_0098.JPG,scald,scald,0.7988,True,0.0,0.2011,0.7988
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9554.JPG,healthy,healthy,0.9622,True,0.9622,0.0369,0.001
+Malting_Barley_Dataset/Experiment/Scald/IMG_8052.JPG,scald,scald,0.9383,True,1e-04,0.0616,0.9383
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7988.JPG,net_blotch,net_blotch,0.9571,True,0.0017,0.9571,0.0411
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6461.JPG,net_blotch,net_blotch,0.964,True,0.0002,0.964,0.0358
+Malting_Barley_Dataset/Experiment/Scald/IMG_0045.JPG,scald,scald,0.7205,True,0.0,0.2795,0.7205
+Malting_Barley_Dataset/Experiment/Scald/IMG_7449.JPG,scald,scald,0.9538,True,0.0012,0.045,0.9538
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0764.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_1540.JPG,scald,scald,0.9993,True,0.0,0.0007,0.9993
+Malting_Barley_Dataset/Experiment/Scald/IMG_8129.JPG,scald,net_blotch,0.8737,False,0.0037,0.8737,0.1227
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0184.JPG,net_blotch,net_blotch,0.8561,True,0.0008,0.8561,0.1431
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1866.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1851.JPG,healthy,healthy,0.9949,True,0.9949,0.005,1e-04
+Malting_Barley_Dataset/Experiment/Healthy/IMG_1747.JPG,healthy,healthy,0.9987,True,0.9987,0.0013,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0642.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0387.JPG,healthy,healthy,0.987,True,0.987,0.0129,1e-04
+Malting_Barley_Dataset/Experiment/Scald/IMG_7144.JPG,scald,scald,0.9372,True,0.0,0.0628,0.9372
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7180.JPG,net_blotch,net_blotch,0.5062,True,1e-04,0.5062,0.4937
+Malting_Barley_Dataset/Experiment/Scald/IMG_0022.JPG,scald,net_blotch,0.6196,False,0.0002,0.6196,0.3802
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0576.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0868.JPG,healthy,healthy,0.9973,True,0.9973,0.001,0.0017
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7542.JPG,net_blotch,net_blotch,0.9978,True,1e-04,0.9978,0.0021
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8247.JPG,healthy,healthy,0.9967,True,0.9967,0.0032,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6661.JPG,net_blotch,net_blotch,0.9414,True,1e-04,0.9414,0.0585
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9691.JPG,healthy,healthy,0.9999,True,0.9999,1e-04,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7317.JPG,scald,scald,0.9399,True,0.0,0.0601,0.9399
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7909.JPG,net_blotch,scald,0.6395,False,0.0002,0.3603,0.6395
+Malting_Barley_Dataset/Experiment/Scald/IMG_0071.JPG,scald,net_blotch,0.5317,False,0.0,0.5317,0.4683
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_1753.JPG,net_blotch,net_blotch,0.9681,True,0.031,0.9681,0.0009
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7931.JPG,net_blotch,net_blotch,0.9732,True,0.0,0.9732,0.0268
+Malting_Barley_Dataset/Experiment/Scald/IMG_7281.JPG,scald,scald,0.9866,True,0.0,0.0134,0.9866
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7962.JPG,net_blotch,net_blotch,0.8672,True,0.0002,0.8672,0.1325
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7571.JPG,net_blotch,net_blotch,0.9814,True,0.0011,0.9814,0.0175
+Malting_Barley_Dataset/Experiment/Scald/IMG_7130.JPG,scald,scald,0.9896,True,1e-04,0.0103,0.9896
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0265.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_7269.JPG,scald,scald,0.9635,True,0.0,0.0365,0.9635
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0298.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6841.JPG,net_blotch,net_blotch,0.7944,True,0.0288,0.7944,0.1768
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0773.JPG,healthy,healthy,0.9997,True,0.9997,0.0003,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_8079.JPG,scald,scald,0.7815,True,0.0115,0.2071,0.7815
+Malting_Barley_Dataset/Experiment/Scald/IMG_7360.JPG,scald,scald,0.9941,True,0.0,0.0059,0.9941
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7833.JPG,net_blotch,scald,0.7112,False,0.0002,0.2886,0.7112
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6780.JPG,net_blotch,net_blotch,0.6242,True,0.0,0.6242,0.3758
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7913.JPG,net_blotch,net_blotch,0.9709,True,0.0,0.9709,0.0291
+Malting_Barley_Dataset/Experiment/Scald/IMG_8039.JPG,scald,scald,0.9655,True,0.0006,0.0339,0.9655
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7084.JPG,net_blotch,scald,0.6548,False,1e-04,0.3452,0.6548
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0852.JPG,healthy,healthy,0.9826,True,0.9826,0.0166,0.0008
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7187.JPG,net_blotch,net_blotch,0.8975,True,0.0528,0.8975,0.0498
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7501.JPG,net_blotch,scald,0.6036,False,0.0062,0.3902,0.6036
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7846.JPG,net_blotch,net_blotch,0.9915,True,0.0036,0.9915,0.0049
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0302.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_8056.JPG,scald,scald,0.9813,True,0.0,0.0186,0.9813
+Malting_Barley_Dataset/Experiment/Scald/IMG_7405.JPG,scald,scald,0.9851,True,0.0,0.0149,0.9851
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9616.JPG,healthy,healthy,0.9779,True,0.9779,0.0202,0.0019
+Malting_Barley_Dataset/Experiment/Scald/IMG_7356.JPG,scald,scald,0.9176,True,0.025,0.0574,0.9176
+Malting_Barley_Dataset/Experiment/Scald/IMG_7492.JPG,scald,scald,0.981,True,0.0,0.019,0.981
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_6613.JPG,net_blotch,net_blotch,0.8462,True,0.0003,0.8462,0.1535
+Malting_Barley_Dataset/Experiment/Scald/IMG_6477.JPG,scald,scald,0.8565,True,0.0,0.1435,0.8565
+Malting_Barley_Dataset/Experiment/Healthy/IMG_8256.JPG,healthy,healthy,1.0,True,1.0,0.0,0.0
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_0158.JPG,net_blotch,net_blotch,0.9588,True,0.0,0.9588,0.0412
+Malting_Barley_Dataset/Experiment/Scald/IMG_7140.JPG,scald,scald,0.8824,True,1e-04,0.1175,0.8824
+Malting_Barley_Dataset/Experiment/Healthy/IMG_0566.JPG,healthy,healthy,0.9998,True,0.9998,0.0002,0.0
+Malting_Barley_Dataset/Experiment/Healthy/IMG_9523.JPG,healthy,healthy,0.9997,True,0.9997,0.0003,0.0
+Malting_Barley_Dataset/Experiment/Scald/IMG_0075.JPG,scald,scald,0.775,True,0.0,0.2249,0.775
+Malting_Barley_Dataset/Experiment/Net Blotch/IMG_7102.JPG,net_blotch,net_blotch,0.9851,True,0.0006,0.9851,0.0143

@@ -83,21 +83,21 @@ python -m src.model.predict путь/к/снимку.jpg --crop maize
 
 | Культура | Веса | Классы |
 | --- | --- | --- |
-| Пшеница | `models/stage4.pt` | здоровое растение, жёлтая ржавчина, бурая ржавчина, септориоз, мучнистая роса |
-| Ячмень | `models/barley.pt` | здоровый лист, бурая ржавчина ячменя, рамулярия |
+| Пшеница | `models/stage10.pt` | здоровое растение, жёлтая ржавчина, бурая ржавчина, септориоз, мучнистая роса |
+| Ячмень | `models/barley2.pt` | здоровый лист, сетчатая пятнистость, ринхоспориоз (ожог) |
 | Кукуруза | `models/maize.pt` | здоровый лист, ожог листа, серая пятнистость, повреждение совкой |
 
 Русские названия и описание признаков лежат в `configs/dataset.yaml`, `configs/dataset_barley.yaml` и `configs/dataset_maize.yaml`. Модель не знает классов другой культуры: ячмень не может ответить «септориоз», кукуруза не может ответить «ржавчина».
 
-`models/stage10.pt` — более поздняя пшеничная модель. На том же тесте из 149 снимков у `stage4.pt` accuracy 0,711, у `stage10.pt` — 0,819. Сайт по-прежнему отвечает весами `stage4.pt`. Ячмень и кукуруза в этот эксперимент не входят.
+`models/stage10.pt` — улучшенная пшеничная модель. На том же тесте из 149 снимков у `stage4.pt` accuracy 0,711, у `stage10.pt` — 0,819. Сайт теперь отвечает весами `stage10.pt`; `stage4.pt` оставлен для сравнения.
 
-На валидации ячменя accuracy `barley.pt` — 0,686 (366 снимков), кукурузы `maize.pt` — 0,958 (288 снимков). Это другие выборки, их нельзя сравнивать с тестом пшеницы.
+Ячмень (`barley2.pt`, классы healthy / net_blotch / scald) на тесте из 455 снимков — accuracy 0,903; кукуруза `maize.pt` на валидации — 0,958 (288 снимков). Это другие выборки, их нельзя сравнивать с тестом пшеницы.
 
 ## Как получились веса
 
 Обучение — `python -m src.model.train`. Конфиг по умолчанию `configs/train.yaml`: ImageNet-веса, замороженный backbone, 10 эпох, Adam, веса классов по частоте, ранняя остановка по validation accuracy. Чекпоинт хранит состояние сети, имена классов и конфиг предобработки, поэтому предсказание не зависит от того, какой yaml лежит рядом.
 
-Ячмень (`configs/train_barley.yaml`) дообучает голову, стартуя с backbone `stage4.pt`. Кукуруза (`configs/train_maize.yaml`) размораживает backbone и тоже стартует со `stage4.pt`. Улучшенная пшеница обучается отдельно:
+Ячмень (`configs/train_barley2.yaml`) обучает голову поверх замороженного ImageNet-backbone на наборе net blotch / scald / healthy (`configs/dataset_barley2.yaml`). Кукуруза (`configs/train_maize.yaml`) размораживает backbone, стартуя со `stage4.pt`. Улучшенная пшеница обучается отдельно:
 
 ```bash
 python -m src.model.train --config configs/train_stage10.yaml --reports-dir reports/stage10
@@ -135,7 +135,7 @@ src/data/         скачивание и подготовка выборок
 src/control/      контрольные наборы по классам и прогон через приложение
 src/paths.py      пути и чтение yaml
 configs/          классы, гиперпараметры, контрольные проверки
-models/           stage4.pt, stage10.pt, barley.pt, maize.pt
+models/           stage4.pt, stage10.pt, barley.pt, barley2.pt, maize.pt
 data/processed/   csv-разбиения без самих картинок
 reports/          метрики, матрицы ошибок, сводки обучения
 ```
@@ -145,5 +145,5 @@ reports/          метрики, матрицы ошибок, сводки об
 Код — учебный проект. Изображения принадлежат авторам наборов и используются по CC-BY-4.0.
 
 - Пшеница: Long, M. C., Hartley, M., Morris, R. J., & Brown, J. K. M. (2023). Wheat disease images (small dataset) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7573133
-- Ячмень: Martello, S., Genze, N., & Grimm, D. G. (2026). Dataset 10.17632/4ny92p2r8f.1, подмножество Project-AgML/barley_disease_segmentation.
+- Ячмень: Fantu, A. (2022). Net Bloch, Leaf Scald and Healthy Malting Barley Leaves [Data set]. Mendeley Data. https://doi.org/10.17632/8nzpnwkncp.1
 - Кукуруза: Ahmed, F. (2026). MLD: A Multi-Class Maize Leaf Disease Image Dataset from Bangladesh (2025) [Data set]. Mendeley Data. https://doi.org/10.17632/3myfctrgk3.1

@@ -1,0 +1,69 @@
+{
+  "baseline_images": 366,
+  "candidate_images": 366,
+  "same_paths": true,
+  "baseline_accuracy": 0.6858,
+  "candidate_accuracy": 0.6366,
+  "baseline_errors": 115,
+  "candidate_errors": 133,
+  "recall": [
+    {
+      "class_name": "brown_rust",
+      "baseline": 0.5977,
+      "candidate": 0.4943
+    },
+    {
+      "class_name": "healthy",
+      "baseline": 0.8738,
+      "candidate": 0.7056
+    },
+    {
+      "class_name": "ramularia",
+      "baseline": 0.1846,
+      "candidate": 0.6
+    }
+  ],
+  "focus_pairs": [
+    {
+      "pair": "septoria -> yellow_rust",
+      "baseline": 0,
+      "candidate": 0,
+      "delta": 0
+    },
+    {
+      "pair": "brown_rust -> yellow_rust",
+      "baseline": 0,
+      "candidate": 0,
+      "delta": 0
+    },
+    {
+      "pair": "septoria -> brown_rust",
+      "baseline": 0,
+      "candidate": 0,
+      "delta": 0
+    },
+    {
+      "pair": "yellow_rust -> septoria",
+      "baseline": 0,
+      "candidate": 0,
+      "delta": 0
+    },
+    {
+      "pair": "brown_rust -> septoria",
+      "baseline": 0,
+      "candidate": 0,
+      "delta": 0
+    }
+  ],
+  "paired_accuracy": {
+    "fixed": 50,
+    "regressed": 68,
+    "delta": -0.0492,
+    "delta_95ci": [
+      -0.1093,
+      0.0082
+    ],
+    "rounds": 1000,
+    "seed": 42
+  }
+}

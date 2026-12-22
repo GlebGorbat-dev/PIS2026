@@ -29,17 +29,19 @@ HISTORY_DIR = DATA_DIR / "history"
 
 MODELS_DIR = PROJECT_ROOT / "models"
 STAGE4_CHECKPOINT = MODELS_DIR / "stage4.pt"
+STAGE10_CHECKPOINT = MODELS_DIR / "stage10.pt"
 CROP_GATE_WEIGHTS = MODELS_DIR / "crop_gate.pt"
 BARLEY_CHECKPOINT = MODELS_DIR / "barley.pt"
+BARLEY2_CHECKPOINT = MODELS_DIR / "barley2.pt"
 MAIZE_CHECKPOINT = MODELS_DIR / "maize.pt"
 CROP_CHECKPOINTS = {
-    "wheat": STAGE4_CHECKPOINT,
-    "barley": BARLEY_CHECKPOINT,
+    "wheat": STAGE10_CHECKPOINT,
+    "barley": BARLEY2_CHECKPOINT,
     "maize": MAIZE_CHECKPOINT,
 }
 CROP_DATASET_CONFIGS = {
     "wheat": DATASET_CONFIG,
-    "barley": CONFIGS_DIR / "dataset_barley.yaml",
+    "barley": CONFIGS_DIR / "dataset_barley2.yaml",
     "maize": CONFIGS_DIR / "dataset_maize.yaml",
 }
 CROP_TITLES = {

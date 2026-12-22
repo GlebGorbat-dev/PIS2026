@@ -355,5 +355,5 @@ def health() -> dict[str, object]:
         },
         "max_upload_bytes": MAX_UPLOAD_BYTES,
         "model_loaded": MODEL_STATE["loaded"],
-        "model_weights": relative_to_root(STAGE4_CHECKPOINT),
+        "model_weights": relative_to_root(CROP_CHECKPOINTS[DEFAULT_CROP]),
     }
